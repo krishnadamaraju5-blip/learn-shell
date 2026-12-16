@@ -34,7 +34,9 @@ if [ -z "$files_to_delete" ]; then
 	exit 0
 fi
 
+# here i am writing while loop the value stored in files_to_delete are 
 while IFS= read -r line
 do
     echo "File is going to be deleted: $line"
+	rm -f $line
 done <<< "$files_to_delete"
