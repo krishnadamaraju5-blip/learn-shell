@@ -4,7 +4,7 @@ source_dir=$1  # Firt arg will be the source dir
 days=${2:-14} # Second arg will be any number. If any specific number is not give it will take 14 days as default 
 
 usuage(){
-	echo -e "${R} USUAGE:: [SOURCE_DIR] [days(Optional), default to 14 days)]${N}"
+	echo -e "${R} USUAGE:: $0 [SOURCE_DIR] [days(Optional), default to 14 days)]${N}"
 	exit 1
 }
 
