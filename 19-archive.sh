@@ -30,7 +30,7 @@ if [ ! -d "$source_dir" ]; then
 fi
 
 if [ ! -d "dest_dir" ]; then
-	echo "Destionation Directory: $dest_dir does not exist"
+	echo "Destination Directory: $dest_dir does not exist"
 	exit 1
 fi
 
