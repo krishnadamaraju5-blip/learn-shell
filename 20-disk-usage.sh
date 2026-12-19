@@ -11,7 +11,7 @@ while IFS= read -r line; do
 	fi
 done <<<"$disk_usage"
 
-echo "message"
+echo -e "message"
 
 
 
