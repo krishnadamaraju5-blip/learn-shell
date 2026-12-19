@@ -14,6 +14,6 @@ done <<<"$disk_usage"
 
 echo -e "$message"
 
-sh mail.sh "Devops Team" "$server_ip" "High Disk Usage" "$message" "shashank.krisha9@gmail.com" "Warning: High Disk Usage Alert"
+sh 21-mail.sh "Devops Team" "$server_ip" "High Disk Usage" "$message" "shashank.krisha9@gmail.com" "Warning: High Disk Usage Alert"
 
 
